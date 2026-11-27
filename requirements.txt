@@ -1,0 +1,26 @@
+# Working LangChain related libraries for this project
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langgraph
+langchain-groq
+langchain-ollama
+langchain-openai
+langchain-tavily
+
+# Environment and data validation libraries
+python-dotenv
+pydantic
+httpx
+requests
+
+# Search and retrieval libraries
+# These are the libraries that work for this project
+# No extra setup is needed beyond installing the packages below
+tavily-python
+duckduckgo-search
+faiss-cpu
+chromadb
+pypdf
+beautifulsoup4

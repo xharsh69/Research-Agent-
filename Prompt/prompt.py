@@ -1,7 +1,7 @@
 
 
 
-def search_prompt():
+def research_prompt():
     prompt = """
     You are an intelligent research assistant.
 

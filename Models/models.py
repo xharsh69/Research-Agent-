@@ -9,7 +9,7 @@ load_dotenv()
 def Groq():
     model = ChatGroq(
         model="openai/gpt-oss-120b",
-        temperature=1
+        temperature=0.2
     )
 
     return model
@@ -19,7 +19,7 @@ def openai():
     model="auto",
     base_url=os.getenv("FREELLMAPI_BASE_URL"),
     api_key=os.getenv("FREELLMAPI_API_KEY"),
-    temperature=0.7
+    temperature=0
     )
 
     return model
